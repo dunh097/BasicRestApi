@@ -55,7 +55,7 @@ Berikut adalah daftar endpoint yang tersedia pada API ini.
 
 API ini telah di-deploy menggunakan Railway dan dapat diakses secara publik melalui URL berikut:
 
-**https://basicrestapi-production-470f.up.railway.app**
+**https://basicrestapi-production-470f.up.railway.app/api/users**
 
 Contoh Endpoint:
 - `GET https://basicrestapi-production-470f.up.railway.app/api/users`
